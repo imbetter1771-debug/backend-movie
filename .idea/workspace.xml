@@ -5,15 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f15d8154-b814-40c4-9d2c-baf9fdb9a3b7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/controllers/authController.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/routes/authRoutes.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/utils/generateToken.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/prisma/seed.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/prisma/schema.prisma" beforeDir="false" afterPath="$PROJECT_DIR$/prisma/schema.prisma" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/app.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/movieRouter.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/movieRouter.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -75,7 +69,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1768651950778</updated>
-      <workItem from="1768651950785" duration="5559000" />
+      <workItem from="1768651950785" duration="6099000" />
     </task>
     <servers />
   </component>
