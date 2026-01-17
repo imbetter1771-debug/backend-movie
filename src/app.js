@@ -5,18 +5,19 @@ import {disconnectDB} from "./config/db.js";
 // import Routes
 import movieRoutes from "./routes/movieRouter.js"
 import authRoutes from "./routes/authRoutes.js"
-
+import watchListRoutes from "./routes/watchListRoutes.js"
 
 config()
 const app = express()
 
 // Body parsing middlewares
 app.use(express.json())
-app.use(express.urlencoded({ extended: true }))
+app.use(express.urlencoded({extended: true}))
 
 // API Routes
 app.use('/movies', movieRoutes);
 app.use("/auth", authRoutes);
+app.use("/watchlist", watchListRoutes);
 
 
 app.get('/', (req, res) => {
