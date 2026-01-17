@@ -1,16 +1,22 @@
 import express from 'express';
 import {config} from 'dotenv'
+import {disconnectDB} from "./config/db.js";
 
 // import Routes
-import router from "./routes/movieRouter.js"
-import {disconnectDB} from "./config/db.js";
+import movieRoutes from "./routes/movieRouter.js"
+import authRoutes from "./routes/authRoutes.js"
 
 
 config()
-const app = express();
+const app = express()
+
+// Body parsing middlewares
+app.use(express.json())
+app.use(express.urlencoded({ extended: true }))
 
 // API Routes
-app.use('/movies', router);
+app.use('/movies', movieRoutes);
+app.use("/auth", authRoutes);
 
 
 app.get('/', (req, res) => {

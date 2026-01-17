@@ -1,10 +1,19 @@
 import express from 'express'
 
-const router = express.Router()
+const movieRoutes = express.Router()
 
-router.get('/', (req, res) => {
-    res.json({message: "movies"})
+movieRoutes.get('/', (req, res) => {
+    res.json({message: "get"})
+})
+movieRoutes.post('/', (req, res) => {
+    res.json({message: "post"})
+})
+movieRoutes.put('/', (req, res) => {
+    res.json({message: "put"})
+})
+movieRoutes.delete('/', (req, res) => {
+    res.json({message: "delete"})
 })
 
 
-export default router
+export default movieRoutes
