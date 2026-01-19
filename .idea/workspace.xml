@@ -5,12 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f15d8154-b814-40c4-9d2c-baf9fdb9a3b7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/middleware/validateRequest.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/validators/watchlistValidators.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/routes/watchListRoutes.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/watchListRoutes.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -20,6 +16,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "FmoSociety"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/imbetter1771-debug/backend-movie.git",
+    "accountId": "758f9ead-32bc-41d8-9847-04d20b22594e"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4
 }</component>
@@ -76,6 +84,8 @@
       <workItem from="1768651950785" duration="10144000" />
       <workItem from="1768732280459" duration="5447000" />
       <workItem from="1768811251587" duration="5634000" />
+      <workItem from="1768819869723" duration="27000" />
+      <workItem from="1768821836513" duration="396000" />
     </task>
     <servers />
   </component>
@@ -103,7 +113,6 @@
         <line-breakpoint enabled="true" type="javascript">
           <url>file://$PROJECT_DIR$/src/controllers/authController.js</url>
           <line>4</line>
-          <properties lambdaOrdinal="-1" />
           <option name="timeStamp" value="5" />
         </line-breakpoint>
       </breakpoints>
