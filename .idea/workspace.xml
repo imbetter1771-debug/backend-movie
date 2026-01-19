@@ -5,9 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f15d8154-b814-40c4-9d2c-baf9fdb9a3b7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/middleware/authMiddleware.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/middleware/validateRequest.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/validators/watchlistValidators.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/controllers/watchListController.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/controllers/watchListController.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/routes/watchListRoutes.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/routes/watchListRoutes.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -73,7 +75,7 @@
       <updated>1768651950778</updated>
       <workItem from="1768651950785" duration="10144000" />
       <workItem from="1768732280459" duration="5447000" />
-      <workItem from="1768811251587" duration="3381000" />
+      <workItem from="1768811251587" duration="5634000" />
     </task>
     <servers />
   </component>
